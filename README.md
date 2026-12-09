@@ -95,3 +95,7 @@ project doesn't attempt yet (see "Natural next steps").
 - Tensor-core path via `mma.sync`/IMMA for Turing+ instead of `__dp4a`.
 - Int4 weights (common in LLM quantization) instead of int8.
 - Zero-point (asymmetric) quantization instead of symmetric-only.
+
+---
+
+© 2026 Han Yu (Heidi) Wang · First published 2026-11-26 · License: MIT (see [LICENSE](LICENSE))
